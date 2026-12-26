@@ -5,7 +5,7 @@ cask "vibe-terminal" do
   url "https://github.com/usageflow/homebrew-tap/releases/download/vibe-terminal-v#{version}/VibeTerminal-#{version}-arm64.zip"
   name "Vibe Terminal"
   desc "Native terminal for Claude Code and Codex sessions"
-  homepage "https://usageflow.io"
+  homepage "https://usageflow.io/"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
