@@ -1,6 +1,6 @@
 cask "vibe-terminal" do
-  version "0.1.0"
-  sha256 "52de9d42471f1bf958e123ef1662b7f448712a09f73e877d7aa4290708910894"
+  version "1.0.0"
+  sha256 "3a07129957fc2040e0ca6c408ad2015e0c6943edda0eda00f2fcef34c452a4dc"
 
   url "https://github.com/usageflow/homebrew-tap/releases/download/vibe-terminal-v#{version}/VibeTerminal-#{version}-arm64.zip"
   name "Vibe Terminal"
@@ -13,7 +13,7 @@ cask "vibe-terminal" do
   app "Vibe Terminal.app"
 
   caveats <<~EOS
-    This preview build is not notarized, so macOS blocks the first launch.
+    This build is not notarized, so macOS blocks the first launch.
     Open the app once, then go to System Settings > Privacy & Security and click "Open Anyway".
   EOS
 end
