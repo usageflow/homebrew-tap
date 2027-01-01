@@ -29,3 +29,9 @@ brew install --cask usageflow/tap/vibe-terminal
 
 Apple Silicon, macOS 14 or newer. The build is not notarized: open the app once, then click **Open Anyway** in
 System Settings > Privacy & Security.
+
+### License
+
+Vibe Terminal is proprietary software, © Ronen Albagli. It is free to install and use under the
+[Vibe Terminal License Agreement](LICENSE-vibe-terminal). Redistribution, modification and reverse
+engineering are not permitted. Third-party components keep their own licenses.
