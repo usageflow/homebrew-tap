@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.1.8", "date": "2027-01-01",
+    "new": [
+      {"title": "View › Insights", "detail": "Open the Insights tab from the View menu. If UsageFlow is not connected yet, it opens the settings where you connect."}
+    ]
+  },
+  {
     "version": "1.1.7", "date": "2027-01-01",
     "new": [
       {"title": "Connect UsageFlow", "detail": "Optional and off by default. Connect an existing UsageFlow account in Settings › UsageFlow. A disconnected app sends nothing."},
