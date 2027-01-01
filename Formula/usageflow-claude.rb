@@ -1,8 +1,8 @@
 class UsageflowClaude < Formula
   desc "Run Claude Code through UsageFlow policy checks and metering"
   homepage "https://usageflow.io"
-  url "https://github.com/usageflow/usageflow-go-middleware/archive/refs/tags/v2.9.1.tar.gz"
-  sha256 "d11c33bad9e2c9da988476c1e6186c3448f1d40d3d4fc07c800dbb41c7e7762b"
+  url "https://github.com/usageflow/usageflow-go-middleware/archive/refs/tags/v2.10.0.tar.gz"
+  sha256 "27c797218c544f066db9fbc32f10ee74d08d329839d97204fd9452524952e978"
   license "MIT"
   head "https://github.com/usageflow/usageflow-go-middleware.git", branch: "main"
 
