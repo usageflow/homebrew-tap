@@ -7,9 +7,9 @@ class UsageflowCodex < Formula
   head "https://github.com/usageflow/usageflow-go-middleware.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/usageflow/homebrew-tap/releases/download/usageflow-cli-v2.9.1"
-    sha256 cellar: :any_skip_relocation, arm64_ventura: "9ead2cdbc8f9285c66235dd9e20986ff4c6b90f70a56cb9e2c34404643497e42"
-    sha256 cellar: :any_skip_relocation, ventura:       "fa01a268a6f07c242521ffe15e78154110803694ddb8c72d1e36ae3aeb1ec512"
+    root_url "https://github.com/usageflow/homebrew-tap/releases/download/usageflow-cli-v2.10.0"
+    sha256 cellar: :any_skip_relocation, arm64_ventura: "40e3d255adfd7e8d2eb742e9d814ecd0d85f8918cad578f11e232bae8483a22c"
+    sha256 cellar: :any_skip_relocation, ventura:       "e299b09fa269ddb8497653561acec4d1b79461284bbc5c10005c90aafbe25200"
   end
 
   depends_on "go" => :build
