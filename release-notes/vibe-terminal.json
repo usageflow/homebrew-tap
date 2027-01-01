@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.1.7", "date": "2027-01-01",
+    "new": [
+      {"title": "Connect UsageFlow", "detail": "Optional and off by default. Connect an existing UsageFlow account in Settings › UsageFlow. A disconnected app sends nothing."},
+      {"title": "Recommendations", "detail": "When connected, see recommendations from your own agent sessions in Daily Brief and review each one beside the terminal."}
+    ],
+    "open": "settings"
+  },
+  {
     "version": "1.1.6", "date": "2027-01-01",
     "new": [
       {"title": "Release notes in the app", "detail": "See what an update brings before you install it, and the full notes once after. Reopen them from Help › What’s New."}
