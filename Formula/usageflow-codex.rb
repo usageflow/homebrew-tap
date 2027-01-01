@@ -1,8 +1,8 @@
 class UsageflowCodex < Formula
   desc "Run Codex through UsageFlow policy checks and metering"
   homepage "https://usageflow.io"
-  url "https://github.com/usageflow/usageflow-go-middleware/archive/refs/tags/v2.7.0.tar.gz"
-  sha256 "8e3f20cd2abfb28b29477a5233f488b6df059f66d8e3df1dad88428a39edb014"
+  url "https://github.com/usageflow/usageflow-go-middleware/archive/refs/tags/v2.9.0.tar.gz"
+  sha256 "ab9052253868aafce1a339014f938c77d784b3fb0ef727de27dc10d56bccba54"
   license "MIT"
   head "https://github.com/usageflow/usageflow-go-middleware.git", branch: "main"
 
