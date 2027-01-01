@@ -6,6 +6,12 @@ class UsageflowCodex < Formula
   license "MIT"
   head "https://github.com/usageflow/usageflow-go-middleware.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/usageflow/homebrew-tap/releases/download/usageflow-cli-v2.9.1"
+    sha256 cellar: :any_skip_relocation, arm64_ventura: "9ead2cdbc8f9285c66235dd9e20986ff4c6b90f70a56cb9e2c34404643497e42"
+    sha256 cellar: :any_skip_relocation, ventura:       "fa01a268a6f07c242521ffe15e78154110803694ddb8c72d1e36ae3aeb1ec512"
+  end
+
   depends_on "go" => :build
   depends_on :macos
 

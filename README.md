@@ -10,6 +10,17 @@ browser to connect the machine to your UsageFlow account.
 
 Requires macOS. Claude Code and Codex are installed separately.
 
+To upgrade, use the full name:
+
+```bash
+brew update
+brew upgrade usageflow/tap/usageflow-claude
+brew upgrade usageflow/tap/usageflow-codex
+```
+
+Homebrew can skip a formula from a tap it does not trust yet when you run `brew upgrade` alone. The full name
+trusts that formula, and later plain upgrades include it.
+
 ## Vibe Terminal (preview)
 
 ```bash
