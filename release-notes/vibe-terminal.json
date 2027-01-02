@@ -1,5 +1,20 @@
 [
   {
+    "version": "1.1.9", "date": "2027-01-02",
+    "new": [
+      {"title": "History", "detail": "Press Cmd+Y, or type “history” in Cmd+K, to search and reopen older sessions.", "open": "history"},
+      {"title": "Create GitHub PR from a recommendation", "detail": "Open a draft pull request that adds the recommended instructions, after you confirm the repository, lines and description."},
+      {"title": "Add locally", "detail": "Put the same instructions in CLAUDE.local.md instead, kept out of git."}
+    ],
+    "improved": [
+      "The sidebar shows current work. Tabs that are not running leave it after your tab cleanup time."
+    ],
+    "fixed": [
+      "On your own pull request, Approve and Request changes are greyed out and say why: GitHub does not allow them there.",
+      "A recommendation no longer lists the same observation twice."
+    ]
+  },
+  {
     "version": "1.1.8", "date": "2027-01-01",
     "new": [
       {"title": "View › Insights", "detail": "Open the Insights tab from the View menu. If UsageFlow is not connected yet, it opens the settings where you connect."}
