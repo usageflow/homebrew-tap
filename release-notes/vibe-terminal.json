@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.1.10", "date": "2027-01-02",
+    "new": [
+      {"title": "Agents view by type of work (Pro)", "detail": "See your running sessions grouped by what they are doing, such as Implementation, Bug fixes, Research or Ops. It needs UsageFlow Pro and sessions run with usageflow claude or usageflow codex."}
+    ],
+    "improved": ["Without Pro, the Agents tab is shown locked with a PRO tag."]
+  },
+  {
     "version": "1.1.9", "date": "2027-01-02",
     "new": [
       {"title": "History", "detail": "Press Cmd+Y, or type “history” in Cmd+K, to search and reopen older sessions.", "open": "history"},

@@ -1,6 +1,6 @@
 cask "vibe-terminal" do
-  version "1.1.9"
-  sha256 "b08444eb4bbeb932a5f8f503842f81acff33059f282400400478e525ab74c1c4"
+  version "1.1.10"
+  sha256 "0de3d42224a1fe594758098f81ef80c496f55f000f12c98726a2433806e37f40"
 
   url "https://github.com/usageflow/homebrew-tap/releases/download/vibe-terminal-v#{version}/VibeTerminal-#{version}-arm64.zip"
   name "Vibe Terminal"
